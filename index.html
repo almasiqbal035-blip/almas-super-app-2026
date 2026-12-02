@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="ps" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071c20">
+<title><title>ALMAS NEW TEST 2026</title> </title>
+<style>
+:root{
+ --bg:#071719;--panel:#10282a;--panel2:#153537;
+ --gold:#e6c477;--green:#28c5a0;--text:#f4f7f3;
+ --muted:#a9bfba;--line:#ffffff18;--danger:#ff7777;
+}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at top right,#16443d 0,#071719 42%,#061214 100%);color:var(--text);font-family:Arial,Tahoma,sans-serif;min-height:100vh}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+header{position:sticky;top:0;z-index:10;background:#071719ed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:13px 15px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:43px;height:43px;border-radius:15px;background:linear-gradient(145deg,#f0d58f,#98733b);color:#102321;display:grid;place-items:center;font-size:22px;font-weight:bold;box-shadow:0 5px 22px #e6c47730}
+.brand h1{font-size:17px;margin:0;color:var(--gold)}
+.brand small{display:block;color:var(--muted);font-size:10px;margin-top:4px}
+.top-actions{display:flex;gap:7px}
+.iconbtn{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:12px;padding:9px 11px}
+main{max-width:850px;margin:auto;padding:16px 14px 95px}
+.hero{padding:21px;border:1px solid #e6c47735;border-radius:23px;background:linear-gradient(130deg,#1b5146dd,#102b30ed 60%,#172c3a);box-shadow:0 14px 35px #0004;position:relative;overflow:hidden}
+.hero:after{content:"✦";position:absolute;left:20px;top:12px;font-size:90px;color:#e6c47719}
+.hero h2{font-size:25px;margin:0 0 9px;color:#ffe2a2}
+.hero p{color:#d4e4dc;line-height:1.8;font-size:13px;margin:0 0 15px;max-width:500px}
+.primary{border:0;border-radius:13px;padding:12px 17px;background:linear-gradient(120deg,#e8cc85,#b58a45);color:#17251e;font-weight:bold}
+.secondary{border:1px solid var(--line);border-radius:12px;padding:10px 13px;background:#ffffff0b;color:var(--text)}
+.section-head{display:flex;justify-content:space-between;align-items:center;margin:22px 2px 12px}
+.section-head h3{font-size:16px;margin:0}
+.section-head span{font-size:11px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.tile{border:1px solid var(--line);border-radius:18px;padding:15px;background:linear-gradient(145deg,#163436eF,#102326);color:var(--text);text-align:right;min-height:108px;transition:.15s}
+.tile:active{transform:scale(.98)}
+.tile .ico{font-size:25px;display:block;margin-bottom:10px}
+.tile b{display:block;font-size:14px}
+.tile small{display:block;color:var(--muted);font-size:11px;margin-top:6px;line-height:1.5}
+.panel{border:1px solid var(--line);border-radius:19px;padding:16px;background:#102629eF;margin-top:13px}
+.panel h3{margin:0 0 12px;font-size:16px;color:var(--gold)}
+.muted{color:var(--muted);font-size:12px;line-height:1.8}
+.field{width:100%;border:1px solid var(--line);background:#081a1d;color:var(--text);padding:12px;border-radius:12px;margin:6px 0 12px;outline:none}
+.field:focus{border-color:var(--green)}
+label{font-size:12px;color:var(--muted)}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.actions button{flex:1;min-width:100px}
+.item{padding:12px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:8px;align-items:center}
+.item:last-child{border:0}
+.item strong{font-size:13px}
+.item small{display:block;color:var(--muted);font-size:11px;margin-top:4px}
+.pill{border:1px solid #28c5a055;color:var(--green);border-radius:30px;padding:5px 9px;font-size:10px;white-space:nowrap}
+.nav{position:fixed;bottom:0;left:0;right:0;z-index:12;background:#071719f2;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:8px 4px calc(8px + env(safe-area-inset-bottom));backdrop-filter:blur(15px)}
+.nav button{background:none;border:0;color:var(--muted);font-size:10px;display:grid;gap:4px;justify-items:center;padding:4px}
+.nav button span{font-size:19px}
+.nav button.active{color:var(--gold)}
+.page{display:none}.page.active{display:block}
+.notice{padding:11px;border-radius:12px;background:#e6c47712;border:1px solid #e6c47730;color:#f0dcae;font-size:12px;line-height:1.8;margin:10px 0}
+.danger{color:var(--danger)}
+.result{background:#071a1c;border:1px solid var(--line);padding:13px;border-radius:12px;margin-top:9px;min-height:45px;white-space:pre-wrap;line-height:1.7}
+footer{text-align:center;color:#76918b;font-size:10px;margin:25px 0}
+.hidden{display:none!important}
+@media(min-width:650px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{padding:30px}.hero h2{font-size:30px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top">
+  <div class="brand">
+   <div class="logo">A</div>
+   <div><h1>ALMAS SUPER APP</h1><small>SMART • SIMPLE • USEFUL</small></div>
+  </div>
+  <div class="top-actions">
+   <button class="iconbtn" onclick="showPage('notifications')" aria-label="خبرتیاوې">🔔</button>
+   <button class="iconbtn" onclick="showPage('profile')" aria-label="حساب">👤</button>
+  </div>
+ </div>
+</header>
+
+<main>
+<section id="home" class="page active">
+ <div class="hero">
+  <h2>ښه راغلاست ALMAS ته</h2>
+  <p>ستاسو د ورځنیو کارونو، زده‌کړې، سفر او معلوماتو لپاره یو منظم ډیجیټل مرکز.</p>
+  <button class="primary" onclick="showPage('services')">خدمات وګوره ←</button>
+ </div>
+ <div class="section-head"><h3>اصلي امکانات</h3><span>ALMAS 2026</span></div>
+ <div class="grid">
+  <button class="tile" onclick="showPage('travel')"><span class="ico">✈️</span><b>الماس سفر</b><small>د سفر پلان، منزلونه او بکینګ غوښتنه</small></button>
+  <button class="tile" onclick="showPage('academy')"><span class="ico">🎓</span><b>ALMAS Academy</b><small>د پروګرامنګ او ټکنالوژۍ زده‌کړه</small></button>
+  <button class="tile" onclick="showPage('calculator')"><span class="ico">🧮</span><b>Calculator</b><small>حساب او محاسبه</small></button>
+  <button class="tile" onclick="showPage('notes')"><span class="ico">📝</span><b>Notes</b><small>یادښتونه ثبت او ساتل</small></button>
+  <button class="tile" onclick="showPage('language')"><span class="ico">🌐</span><b>ژبې</b><small>د ژبو معلومات او ساده لغتونه</small></button>
+  <button class="tile" onclick="showPage('payment')"><span class="ico">💳</span><b>Payment Center</b><small>د تادیاتو معلومات او غوښتنه</small></button>
+  <button class="tile" onclick="showPage('support')"><span class="ico">💬</span><b>مرسته</b><small>پوښتنه او د ستونزې راپور</small></button>
+  <button class="tile" onclick="showPage('profile')"><span class="ico">👤</span><b>زما حساب</b><small>شخصي معلومات او امستنې</small></button>
+ </div>
+ <div class="panel">
+  <h3>د نن ورځې پیغام</h3>
+  <p class="muted">خپل یادښتونه وساته، نوي مهارتونه زده کړه او خپل سفرونه په پلان سره تنظیم کړه. د هر خدمت د حقیقي آنلاین فعالولو لپاره اړوند رسمي اتصال ته اړتیا وي.</p>
+ </div>
+</section>
+
+<section id="services" class="page">
+ <div class="section-head"><h3>ټول خدمات</h3><span>خپل خدمت انتخاب کړه</span></div>
+ <input id="serviceSearch" class="field" placeholder="د خدمت نوم ولټوه..." oninput="filterServices()">
+ <div class="grid" id="serviceGrid">
+  <button class="tile" data-search="سفر الوتنه هوټل" onclick="showPage('travel')"><span class="ico">✈️</span><b>الماس سفر</b><small>د سفر پلان او معلومات</small></button>
+  <button class="tile" data-search="اکاډمي درس پروګرامنګ" onclick="showPage('academy')"><span class="ico">🎓</span><b>اکاډمي</b><small>تخنیکي درسونه</small></button>
+  <button class="tile" data-search="حساب calculator" onclick="showPage('calculator')"><span class="ico">🧮</span><b>حساب ماشین</b><small>جمع، تفریق، ضرب او تقسیم</small></button>
+  <button class="tile" data-search="یادښت note" onclick="showPage('notes')"><span class="ico">📝</span><b>یادښتونه</b><small>خپل معلومات ثبت کړه</small></button>
+  <button class="tile" data-search="ژبه language" onclick="showPage('language')"><span class="ico">🌐</span><b>ژبې</b><small>لغتونه او ژبني معلومات</small></button>
+  <button class="tile" data-search="تادیه پیسې payment" onclick="showPage('payment')"><span class="ico">💳</span><b>تادیات</b><small>د پیسو معلومات</small></button>
+  <button class="tile" data-search="مرسته support شکایت" onclick="showPage('support')"><span class="ico">🛟</span><b>مرسته او شکایت</b><small>د ستونزې راپور</small></button>
+  <button class="tile" data-search="حساب profile" onclick="showPage('profile')"><span class="ico">👤</span><b>پروفایل</b><small>شخصي معلومات</small></button>
+ </div>
+</section>
+
+<section id="travel" class="page">
+ <div class="hero"><h2>✈️ الماس سفر</h2><p>د خپل سفر د پلان لپاره ښارونه او نېټې ولیکه. دا نسخه د سفر غوښتنه په موبایل کې ساتي؛ حقیقي ټکټ نه صادروي.</p></div>
+ <div class="panel">
+  <h3>د سفر غوښتنه</h3>
+  <label>له کوم ښار څخه؟</label><input id="fromCity" class="field" placeholder="مثلاً: خوست">
+  <label>کوم ښار ته ځې؟</label><input id="toCity" class="field" placeholder="مثلاً: کابل">
+  <label>د سفر نېټه</label><input id="travelDate" class="field" type="date">
+  <label>د مسافرو شمېر</label><select id="passengers" class="field"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+  <div class="actions"><button class="primary" onclick="saveTravel()">غوښتنه ثبت کړه</button><button class="secondary" onclick="showTravelHistory()">زما غوښتنې</button></div>
+  <div id="travelResult" class="result">ستاسو د سفر معلومات دلته ښکاري.</div>
+ </div>
+ <div class="panel"><h3>د سفر مهم خدمات</h3>
+  <div class="item"><div><strong>الوتنې</strong><small>د هوايي شرکتونو او ټکټونو معلومات</small></div><span class="pill">API ته اړتیا</span></div>
+  <div class="item"><div><strong>هوټلونه</strong><small>د استوګنې لټون او بکینګ</small></div><span class="pill">API ته اړتیا</span></div>
+  <div class="item"><div><strong>ویزه او پاسپورټ</strong><small>د هېوادونو د سفر شرایط</small></div><span class="pill">معلوماتي</span></div>
+  <div class="item"><div><strong>نقشه</strong><small>د منزل او لارې موندل</small></div><span class="pill">انټرنېټ</span></div>
+ </div>
+</section>
+
+<section id="academy" class="page">
+ <div class="section-head"><h3>🎓 ALMAS Academy</h3><span>د زده‌کړې مرکز</span></div>
+ <div class="notice">د ۲۳۶۰ موضوعاتو لپاره به منظم درسي نصاب جوړوو. لاندې د پیل لپاره د موضوعاتو نمونې دي؛ ټول ۲۳۶۰ درسونه لا په دې لومړۍ نسخه کې نه دي لیکل شوي.</div>
+ <input id="lessonSearch" class="field" placeholder="درس ولټوه..." oninput="filterLessons()">
+ <div class="panel" id="lessonList">
+  <div class="item" data-search="HTML ویب پاڼه"><div><strong>۱. HTML څه شی دی؟</strong><small>د ویب پاڼې جوړښت</small></div><button class="secondary" onclick="lessonInfo('HTML','HTML د ویب پاڼې د جوړښت ژبه ده. د سرلیکونو، متنونو، انځورونو، لینکونو او فورمونو لپاره کارېږي.')">درس</button></div>
+  <div class="item" data-search="CSS ډیزاین رنګ"><div><strong>۲. CSS څه شی دی؟</strong><small>رنګونه او ډیزاین</small></div><button class="secondary" onclick="lessonInfo('CSS','CSS د ویب پاڼې د ښکلا، رنګونو، فاصلو، اندازو او Responsive ډیزاین لپاره کارېږي.')">درس</button></div>
+  <div class="item" data-search="JavaScript بټن"><div><strong>۳. JavaScript څه شی دی؟</strong><small>د بټنونو او فعالیتونو منطق</small></div><button class="secondary" onclick="lessonInfo('JavaScript','JavaScript د پاڼې تعامل، محاسبه، معلوماتو بدلول او د کاروونکي د کړنو اداره کوي.')">درس</button></div>
+  <div class="item" data-search="Database ډیټابېس"><div><strong>۴. Database</strong><small>د معلوماتو ساتل</small></div><button class="secondary" onclick="lessonInfo('Database','Database د کاروونکو، فرمایشونو او نورو معلوماتو د منظم ساتلو سیستم دی.')">درس</button></div>
+  <div class="item" data-search="API اتصال"><div><strong>۵. API</strong><small>د دوو سیستمونو اړیکه</small></div><button class="secondary" onclick="lessonInfo('API','API د دوو پروګرامونو ترمنځ د معلوماتو د تبادلې لاره ده.')">درس</button></div>
+  <div class="item" data-search="Security امنیت"><div><strong>۶. Security</strong><small>د حسابونو ساتنه</small></div><button class="secondary" onclick="lessonInfo('Security','امنیت کې قوي پاسورډونه، د معلوماتو کوډول، صلاحیتونه او خوندي سرور شامل دي.')">درس</button></div>
+ </div>
+ <div id="lessonResult" class="result">د درس د لیدلو لپاره د «درس» تڼۍ ووهه.</div>
+</section>
+
+<section id="calculator" class="page">
+ <div class="panel"><h3>🧮 حساب ماشین</h3>
+  <input id="calcA" class="field" type="number" placeholder="لومړۍ شمېره">
+  <select id="calcOp" class="field"><option value="+">جمع (+)</option><option value="-">تفریق (-)</option><option value="*">ضرب (×)</option><option value="/">تقسیم (÷)</option><option value="%">پاتې برخه (%)</option></select>
+  <input id="calcB" class="field" type="number" placeholder="دویمه شمېره">
+  <button class="primary" style="width:100%" onclick="calculate()">حساب وکړه</button>
+  <div id="calcResult" class="result">نتیجه دلته ښکاري.</div>
+ </div>
+</section>
+
+<section id="notes" class="page">
+ <div class="panel"><h3>📝 زما یادښتونه</h3>
+  <input id="noteTitle" class="field" placeholder="د یادښت سرلیک">
+  <textarea id="noteText" class="field" rows="4" placeholder="خپل معلومات دلته ولیکه..."></textarea>
+  <button class="primary" style="width:100%" onclick="addNote()">یادښت وساته</button>
+ </div>
+ <div class="panel"><h3>خوندي شوي یادښتونه</h3><div id="notesList" class="muted">تر اوسه یادښت نشته.</div></div>
+</section>
+
+<section id="language" class="page">
+ <div class="panel"><h3>🌐 د ژبو برخه</h3>
+  <p class="muted">د ژبې د انتخاب او ساده لغتونو تمرین.</p>
+  <select id="langSelect" class="field"><option value="ps">پښتو</option><option value="en">English</option><option value="fa">دري</option></select>
+  <div class="item"><strong>سلام</strong><span>سلام / Hello / سلام</span></div>
+  <div class="item"><strong>مننه</strong><span>مننه / Thank you / تشکر</span></div>
+  <div class="item"><strong>سفر</strong><span>سفر / Travel / سفر</span></div>
+  <div class="item"><strong>اوبه</strong><span>اوبه / Water / آب</span></div>
+  <div class="notice">د هرې ژبې بشپړه ژباړه او غږیز سیستم به د ژباړې او غږیزو خدمتونو له اتصال وروسته فعالېږي.</div>
+ </div>
+</section>
+
+<section id="payment" class="page">
+ <div class="panel"><h3>💳 Payment Center</h3>
+  <div class="notice">د حساب د فعالولو وړاندیز شوی فیس: <b>۲۰۰ افغانۍ</b>. تر رسمي تایید مخکې پیسې مه لېږه. دا مخ د پیسو انتقال نه کوي.</div>
+  <div class="item"><strong>د تادیې لاره</strong><span>ATOMA PAY</span></div>
+  <div class="item"><strong>د اړیکې شمېره</strong><span dir="ltr">+93774401492</span></div>
+  <div class="item"><strong>د حساب ایمیل</strong><span dir="ltr">iqbalalmas97@gmail.com</span></div>
+  <label>د تادیې د رسید یا حوالې شمېره</label><input id="payRef" class="field" placeholder="د معاملې شمېره">
+  <label>ورکړل شوې اندازه (AFN)</label><input id="payAmount" class="field" type="number" placeholder="مثلاً 200">
+  <button class="primary" style="width:100%" onclick="submitPayment()">د تادیې معلومات ثبت کړه</button>
+  <div id="payResult" class="result">د تادیې د معلوماتو حالت.</div>
+  <p class="muted">دا یوازې د رسید معلومات په همدې موبایل کې ثبتوي؛ د پیسو تایید، د حساب خلاصول او اتومات تادیه نه ترسره کوي. د دې لپاره د ATOMA رسمي Merchant/API او خوندي سرور ته اړتیا ده.</p>
+ </div>
+</section>
+
+<section id="support" class="page">
+ <div class="panel"><h3>💬 مرسته او شکایت</h3>
+  <label>ستونزه یا موضوع</label><input id="issueTitle" class="field" placeholder="د ستونزې سرلیک">
+  <label>تفصیل</label><textarea id="issueText" class="field" rows="4" placeholder="ستونزه په تفصیل ولیکه..."></textarea>
+  <button class="primary" style="width:100%" onclick="sendIssue()">راپور ثبت کړه</button>
+  <div id="issueResult" class="result">ستاسو راپور دلته ښکاري.</div>
+  <p class="muted">په دې نسخه کې راپور په همدې موبایل کې ساتل کېږي؛ Admin ته د لېږلو لپاره آنلاین Backend ته اړتیا ده.</p>
+ </div>
+</section>
+
+<section id="notifications" class="page">
+ <div class="panel"><h3>🔔 خبرتیاوې</h3><p class="muted">اوس مهال نوې خبرتیا نشته. کله چې آنلاین خبرتیاوې وصل شي، د حساب، سفر او تادیاتو خبرونه به دلته ښکاره شي.</p></div>
+</section>
+
+<section id="profile" class="page">
+ <div class="panel"><h3>👤 زما پروفایل</h3>
+  <label>ستاسو نوم</label><input id="profileName" class="field" placeholder="خپل نوم ولیکه">
+  <label>ایمیل</label><input id="profileEmail" class="field" type="email" placeholder="name@example.com">
+  <label>د اړیکې شمېره</label><input id="profilePhone" class="field" value="+93774401492" dir="ltr">
+  <button class="primary" style="width:100%" onclick="saveProfile()">معلومات وساته</button>
+  <div id="profileResult" class="result">ستاسو معلومات دلته ښکاري.</div>
+ </div>
+ <div class="panel"><h3>د اپلیکیشن معلومات</h3><div class="item"><strong>نسخه</strong><span>0.1 Preview</span></div><div class="item"><strong>ډیزاین</strong><span>ALMAS 2026</span></div><div class="item"><strong>د مالک اړیکه</strong><span dir="ltr">+93774401492</span></div></div>
+</section>
+
+<footer>© 2026 ALMAS SUPER APP • Made with care</footer>
+</main>
+
+<nav class="nav">
+ <button class="active" data-page="home" onclick="showPage('home')"><span>⌂</span>کور</button>
+ <button data-page="services" onclick="showPage('services')"><span>▦</span>خدمات</button>
+ <button data-page="travel" onclick="showPage('travel')"><span>✈</span>سفر</button>
+ <button data-page="academy" onclick="showPage('academy')"><span>▤</span>درسونه</button>
+ <button data-page="profile" onclick="showPage('profile')"><span>♙</span>حساب</button>
+</nav>
+
+<script>
+const $=id=>document.getElementById(id);
+function getStore(key, fallback){
+ try{return JSON.parse(localStorage.getItem(key)) ?? fallback}catch(e){return fallback}
+}
+function setStore(key,value){
+ try{localStorage.setItem(key,JSON.stringify(value));return true}
+ catch(e){alert('معلومات نه شول ساتل کېدای. د موبایل حافظه وګوره.');return false}
+}
+function showPage(id){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ const page=$(id);
+ if(!page){alert('دا برخه ونه موندل شوه.');return}
+ page.classList.add('active');
+ document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));
+ window.scrollTo(0,0);
+ if(id==='notes')renderNotes();
+}
+function filterServices(){
+ const q=$('serviceSearch').value.trim().toLowerCase();
+ document.querySelectorAll('#serviceGrid .tile').forEach(t=>{
+  t.style.display=t.dataset.search.toLowerCase().includes(q)?'':'none';
+ });
+}
+function filterLessons(){
+ const q=$('lessonSearch').value.trim().toLowerCase();
+ document.querySelectorAll('#lessonList .item').forEach(t=>{
+  t.style.display=t.dataset.search.toLowerCase().includes(q)?'':'none';
+ });
+}
+function lessonInfo(title,body){
+ $('lessonResult').textContent=title+'\n\n'+body;
+}
+function calculate(){
+ const a=Number($('calcA').value),b=Number($('calcB').value),op=$('calcOp').value;
+ if($('calcA').value===''||$('calcB').value===''){ $('calcResult').textContent='مهرباني وکړه دواړه شمېرې ولیکه.';return}
+ if(op==='/'&&b===0){$('calcResult').textContent='پر صفر تقسیم ممکن نه دی.';return}
+ let r=op==='+'?a+b:op==='-'?a-b:op==='*'?a*b:op==='/'?a/b:a%b;
+ $('calcResult').textContent='نتیجه: '+r;
+}
+function addNote(){
+ const title=$('noteTitle').value.trim(),body=$('noteText').value.trim();
+ if(!title||!body){alert('سرلیک او د یادښت متن ولیکه.');return}
+ const notes=getStore('almas_notes',[]);
+ notes.unshift({title,body,date:new Date().toLocaleString()});
+ if(setStore('almas_notes',notes)){
+  $('noteTitle').value='';$('noteText').value='';renderNotes();
+ }
+}
+function renderNotes(){
+ const notes=getStore('almas_notes',[]);
+ $('notesList').innerHTML='';
+ if(!notes.length){$('notesList').textContent='تر اوسه یادښت نشته.';return}
+ notes.forEach((n,i)=>{
+  const box=document.createElement('div');box.className='item';
+  const info=document.createElement('div');
+  const strong=document.createElement('strong');strong.textContent=n.title;
+  const small=document.createElement('small');small.textContent=n.date+' — '+n.body;
+  info.append(strong,small);
+  const del=document.createElement('button');del.className='secondary';del.textContent='ړنګول';
+  del.onclick=()=>{const all=getStore('almas_notes',[]);all.splice(i,1);setStore('almas_notes',all);renderNotes()};
+  box.append(info,del);$('notesList').append(box);
+ });
+}
+function saveTravel(){
+ const from=$('fromCity').value.trim(),to=$('toCity').value.trim(),date=$('travelDate').value;
+ if(!from||!to||!date){$('travelResult').textContent='مهرباني وکړه د روان ښار، منزل او نېټه ولیکه.';return}
+ const trips=getStore('almas_trips',[]);
+ const trip={from,to,date,passengers:$('passengers').value,status:'د غوښتنې مسوده'};
+ trips.unshift(trip);
+ setStore('almas_trips',trips);
+ $('travelResult').textContent='ستاسو د سفر غوښتنه په دې موبایل کې ثبت شوه:\n'+from+' → '+to+'\nنېټه: '+date+'\nمسافر: '+trip.passengers+'\n\nدا لا د ټکټ بکینګ یا تایید نه دی.';
+}
+function showTravelHistory(){
+ const trips=getStore('almas_trips',[]);
+ $('travelResult').textContent=trips.length?trips.map((t,i)=>(i+1)+'. '+t.from+' → '+t.to+' | '+t.date+' | '+t.passengers+' مسافر').join('\n'):'تر اوسه د سفر غوښتنه نشته.';
+}
+function submitPayment(){
+ const ref=$('payRef').value.trim(),amount=Number($('payAmount').value);
+ if(!ref||!amount||amount<=0){$('payResult').textContent='د حوالې شمېره او سمه اندازه ولیکه.';return}
+ const list=getStore('almas_payment_submissions',[]);
+ list.unshift({ref,amount,currency:'AFN',date:new Date().toLocaleString(),status:'د لاسي تایید انتظار'});
+ setStore('almas_payment_submissions',list);
+ $('payResult').textContent='د تادیې معلومات ثبت شول. حالت: د لاسي تایید انتظار. حساب په اتومات ډول نه دی فعال شوی.';
+}
+function sendIssue(){
+ const title=$('issueTitle').value.trim(),body=$('issueText').value.trim();
+ if(!title||!body){$('issueResult').textContent='د ستونزې سرلیک او تفصیل ولیکه.';return}
+ const issues=getStore('almas_issues',[]);
+ issues.unshift({title,body,date:new Date().toLocaleString(),status:'ثبت شوی'});
+ setStore('almas_issues',issues);
+ $('issueTitle').value='';$('issueText').value='';
+ $('issueResult').textContent='ستاسو راپور په دې موبایل کې ثبت شو. آنلاین Admin ته لا نه دی لېږل شوی.';
+}
+function saveProfile(){
+ const profile={name:$('profileName').value.trim(),email:$('profileEmail').value.trim(),phone:$('profilePhone').value.trim()};
+ setStore('almas_profile',profile);
+ $('profileResult').textContent='ستاسو معلومات په دې موبایل کې خوندي شول.';
+}
+function loadProfile(){
+ const p=getStore('almas_profile',null);
+ if(p){$('profileName').value=p.name||'';$('profileEmail').value=p.email||'';$('profilePhone').value=p.phone||'+93774401492'}
+}
+loadProfile();
+renderNotes();
+</script>
+</body>
+</html>
